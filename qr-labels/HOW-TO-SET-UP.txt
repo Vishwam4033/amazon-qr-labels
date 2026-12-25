@@ -1,0 +1,47 @@
+QR LABELS WEB APP - SET UP ON GITHUB PAGES (free, about 5 minutes, use your Mac)
+=================================================================================
+This folder has NO ResourceIDs or Excel file in it. Never upload your Excel file
+to GitHub. You import it on each phone, and it stays saved on that phone only.
+
+A) PUT IT ONLINE (once)
+1. Go to github.com and sign in (or create a free account).
+2. Top right "+" > "New repository".
+   - Repository name: qr-labels
+   - Public (free GitHub Pages needs Public. Only the app code is public, no station data.)
+   - Leave "Add a README" unticked. Click "Create repository".
+3. On the new empty page, click the link "uploading an existing file".
+4. On your Mac, unzip QR-Labels-WebApp.zip and open the "qr-labels" folder.
+   Press Cmd+A to select everything inside it (index.html, app.js, the lib and
+   icons folders, etc.) and drag it all into the GitHub page.
+   Wait until every file is listed (the lib folder is about 12 MB).
+5. Click "Commit changes".
+6. Click "Settings" (top of the repo) > "Pages" (left side).
+   Under "Build and deployment": Source = "Deploy from a branch",
+   Branch = "main" and "/ (root)". Click "Save".
+7. Wait 1 to 2 minutes, refresh the Pages screen. It shows your link:
+   https://YOUR-GITHUB-NAME.github.io/qr-labels/
+
+B) ADD IT TO YOUR IPHONE HOME SCREEN
+1. Save your QR_Code_Generator .xlsm to the Files app (from email, OneDrive, AirDrop).
+2. Open your link in Safari (not Orion).
+3. Tap Share > "Add to Home Screen" > Add.
+4. Open "QR Labels" from the home screen.
+5. Tap "Import Excel file", pick the .xlsm, then "Use this table".
+6. Done. It now works offline too. Allow the camera when the scanner asks.
+
+C) ANDROID
+Open the link in Chrome > three dots > "Add to Home screen" (or "Install app").
+Then import the Excel file the same way.
+
+D) WHEN THE RESOURCEIDs CHANGE
+In the app: "ResourceIDs table" (bottom of the left panel) > "Import new table".
+
+E) UPDATING THE APP LATER
+Upload the new files to the same GitHub repo (same names replace the old ones),
+Commit changes, then open the app on your phone twice (the first open downloads
+the update in the background, the second open uses it).
+
+NOTES
+- Deleting the home screen app also deletes the imported table on that phone.
+- If "Print / Save as PDF" doesn't open from the home screen app, open the same
+  link in Safari and print from there.
